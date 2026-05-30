@@ -1,0 +1,29 @@
+#green{
+  background-color: green;
+}
+#red{
+  background-color: red;
+}
+#blue{
+  background-color: blue;
+}
+button{
+  border-radius: 5px;
+  width: 100px;
+  height:  40px;
+  margin: 5px;
+  color: white;
+  padding: 5px 10px;
+  font-size: 1rem;
+  FONT-WEIGHT: 600;
+}
+body{
+  text-align: center;
+  margin-top: 200px;
+  font-size: 2rem;
+  color: black;
+}
+#random{
+  color: black;
+  margin-top: 50px;
+}
